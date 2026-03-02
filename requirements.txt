@@ -1,0 +1,9 @@
+pandas
+numpy
+scikit-learn
+pgmpy
+causal-learn
+networkx
+faiss-cpu
+sentence-transformers
+python-dotenv

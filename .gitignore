@@ -1,0 +1,13 @@
+# Python venv
+venv/
+.causal_venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code settings
+.vscode/
+
+# Data files (optional)
+data/*.csv
